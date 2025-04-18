@@ -1,0 +1,11 @@
+E:\code\DECODER\bin\Release\DECODER.exe.config
+E:\code\DECODER\bin\Release\DECODER.exe
+E:\code\DECODER\bin\Release\DECODER.pdb
+E:\code\DECODER\obj\Release\DECODER.csproj.AssemblyReference.cache
+E:\code\DECODER\obj\Release\DECODER.csproj.SuggestedBindingRedirects.cache
+E:\code\DECODER\obj\Release\DECODER.Form1.resources
+E:\code\DECODER\obj\Release\DECODER.Properties.Resources.resources
+E:\code\DECODER\obj\Release\DECODER.csproj.GenerateResource.cache
+E:\code\DECODER\obj\Release\DECODER.csproj.CoreCompileInputs.cache
+E:\code\DECODER\obj\Release\DECODER.exe
+E:\code\DECODER\obj\Release\DECODER.pdb

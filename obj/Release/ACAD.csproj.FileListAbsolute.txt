@@ -1,0 +1,10 @@
+E:\code\DECODER\obj\Release\ACAD.csproj.AssemblyReference.cache
+E:\code\DECODER\obj\Release\DECODER.Form1.resources
+E:\code\DECODER\obj\Release\ACAD.Properties.Resources.resources
+E:\code\DECODER\obj\Release\ACAD.csproj.GenerateResource.cache
+E:\code\DECODER\obj\Release\ACAD.csproj.CoreCompileInputs.cache
+E:\code\DECODER\bin\Release\ACAD.exe.config
+E:\code\DECODER\bin\Release\ACAD.exe
+E:\code\DECODER\bin\Release\ACAD.pdb
+E:\code\DECODER\obj\Release\ACAD.exe
+E:\code\DECODER\obj\Release\ACAD.pdb

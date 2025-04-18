@@ -1,0 +1,6 @@
+E:\code\DECODER\obj\Debug\ACAD.csproj.AssemblyReference.cache
+E:\code\DECODER\obj\Debug\ACAD.csproj.SuggestedBindingRedirects.cache
+E:\code\DECODER\obj\Debug\DECODER.Form1.resources
+E:\code\DECODER\obj\Debug\ACAD.Properties.Resources.resources
+E:\code\DECODER\obj\Debug\ACAD.csproj.GenerateResource.cache
+E:\code\DECODER\obj\Debug\ACAD.csproj.CoreCompileInputs.cache
